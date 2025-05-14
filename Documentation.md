@@ -1,14 +1,19 @@
 Luau-x contains a large set of built-in libraries, which help developers keep their code clean and precisely structured. 
 
-# Service Functions
+```lua
+<void> luauX.fetch(name: <string>): <read-only table>
+```
+
+Fetches the pre-defined addon module and returns it for usage.
+
+There are a few addons, such as: **Data, Players, Math, Instance, Table, Game** and they clearly state their purpose.
 
 
 
 
 
 
-
-# 'Instance' Functions
+# luauX.Instance
 
 **Instances** are class objects that exist within the runtime. They're special objects which can show or behave accordingly by modifying their properties.
 
