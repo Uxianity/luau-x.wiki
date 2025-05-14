@@ -1,1 +1,1 @@
-In this page, you'll be able to see and learn functions that exist within luau-x.
+Luau-x contains a large set of built-in libraries, which help developers keep their code. 
