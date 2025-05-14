@@ -18,3 +18,5 @@ Further use is annotated by the auto-completion.
 Luau-x can be used both by client and server, however, each side has a specific limitation.
 
 
+For information about built-in functions and indexes, go to the [documentation.](https://github.com/Uxianity/luau-x/wiki/Documentation)
+
