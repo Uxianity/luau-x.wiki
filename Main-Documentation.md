@@ -22,12 +22,4 @@ local Instance = luauX.fetch("Instance"): <table>
 
 The instance addon serves for the purpose of instance creation and instance manipulation.
 
-### Instance.create()
-
-```lua
-<void> Instance.create(class: <string>): <userdata>
-```
-
-Creates and returns a new class object in the form of a ***"xinstance"***.
-
 Instances have wide amount of functions, refer to the [xinstance documentation]()
