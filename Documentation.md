@@ -20,10 +20,12 @@ local Instance = luauX.fetch("Instance"): <table>
 
 **Instances** are class objects that exist within the runtime. They're special objects which can show or behave accordingly by modifying their properties.
 
-### Instance.new()
+The instance addon serves for the purpose of instance creation and instance manipulation
+
+### Instance.create()
 
 ```lua
-<void> Instance.new(class: <string>): <userdata>
+<void> Instance.create(class: <string>): <userdata>
 ```
 
 Creates a new class object.
