@@ -1,19 +1,19 @@
-**XInstance** is a type of modified instance that brings larger amount of functions. 
+**XInstance** is a type of modified instance that brings larger set of functions. 
 
-# ◽ ADDON FUNCTIONS
+# Addon Functions
 
-> [!IMPORTANT]
-> The following functions are gathered after fetching the addon and are seperate from xinstance functions
+> [!NOTE]
+> The following functions are provided after fetching the addon and are seperate from xinstance functions.
 
-## ◽ Instance To XInstance
+## Convert Instance To XInstance
 
 ```lua
 <void> addon.convert(instance: <Instance>): <XInstance>
 ```
 
-This allows you to convert your instance  to a xinstance.
+This allows you to convert your instance to a xinstance.
 
-## ◽ Creating XInstances
+## Create a new XInstance
 
 ```lua
 <void> addon.new(class: <string>, parent: <Instance | XInstance>): <XInstance>
@@ -21,18 +21,18 @@ This allows you to convert your instance  to a xinstance.
 
 You can create a xinstance instantly, more preferable method if you want to  create a new instance, and convert to an xinstance instantly! All done in one read-able line.
 
-# ◽ XINSTANCE: Their Functions
+# XINSTANCE: Their Functions
 
-> [!IMPORTANT]
+> [!NOTE]
 > The following functions are seperate from the addon and can only be used after `converting` to an xinstance or `creating` the xinstance.
+> We will be calling the `XInstance` object as `xinstance`.
 
-We will be calling the shortcut caller as: `xinstance`
 
-## ◽ Indexions
+## Indexions
 
 Indexions state an indexing method, where you're attempting to get index key for a value in table.
 
-### ◽ Properties
+### Properties
 
 ```lua
 <void> xinstance.Properties: <table>
