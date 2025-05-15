@@ -1,5 +1,6 @@
 Luau-x contains a large set of built-in libraries, which help developers keep their code clean and precisely structured. 
 
+# Fetching Addons
 ```lua
 <void> luauX.fetch(name: <string>): <table>
 ```
@@ -12,9 +13,14 @@ There are a few addons, such as: **Data, Players, Math, Instance, Table, Game** 
 
 
 
-
-# luauX.Instance
+## Fetching Instance Addon
+```lua
+local Instance = luauX.fetch("Instance"): <table>
+```
 
 **Instances** are class objects that exist within the runtime. They're special objects which can show or behave accordingly by modifying their properties.
 
-## Instance.new()
+### Instance.new()
+
+```lua
+<void> Instance.new(
