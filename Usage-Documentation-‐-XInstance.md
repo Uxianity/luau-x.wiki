@@ -21,7 +21,7 @@ This allows you to convert your instance to a xinstance.
 
 You can create a xinstance instantly, more preferable method if you want to  create a new instance, and convert to an xinstance instantly! All done in one read-able line.
 
-# XINSTANCE: Their Functions
+# XInstance Functions
 
 > [!NOTE]
 > The following functions are seperate from the addon and can only be used after `converting` to an xinstance or `creating` the xinstance.
