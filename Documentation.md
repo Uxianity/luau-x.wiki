@@ -13,14 +13,14 @@ There are a few addons, such as: **Data, Players, Math, Instance, Table, Game** 
 
 
 
-## Fetching Instance Addon
+## Using/Fetching Instance Addon
 ```lua
 local Instance = luauX.fetch("Instance"): <table>
 ```
 
 **Instances** are class objects that exist within the runtime. They're special objects which can show or behave accordingly by modifying their properties.
 
-The instance addon serves for the purpose of instance creation and instance manipulation
+The instance addon serves for the purpose of instance creation and instance manipulation.
 
 ### Instance.create()
 
@@ -28,4 +28,6 @@ The instance addon serves for the purpose of instance creation and instance mani
 <void> Instance.create(class: <string>): <userdata>
 ```
 
-Creates a new class object.
+Creates and returns a new class object in the form of a ***"xinstance"***.
+
+Instances have wide amount of functions, refer to the [xinstance documentation]()
