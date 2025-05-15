@@ -23,7 +23,8 @@ You can create a xinstance instantly, more preferable method if you want to  cre
 
 ## XInstance: Their Functions
 
-> [!USAGE]
-> H
+> [!IMPORTANT]
+> The following functions are seperate from the addon and can only be used after `converting` to an xinstance or `creating` the xinstance.
+
 
 
