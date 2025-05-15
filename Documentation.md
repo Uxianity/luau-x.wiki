@@ -23,4 +23,7 @@ local Instance = luauX.fetch("Instance"): <table>
 ### Instance.new()
 
 ```lua
-<void> Instance.new(
+<void> Instance.new(class: <string>): <userdata>
+```
+
+Creates a new class object.
