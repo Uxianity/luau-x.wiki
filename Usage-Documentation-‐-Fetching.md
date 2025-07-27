@@ -8,12 +8,10 @@ The following addons are present within the latest update:
 > [!TIP] 
 > The ***Math*** add-on has a few formula functions and precise calculations to help you easily calculate operations that take plenty of columns and lines natively.
 
-<details>
-<summary> View Math Add-on Functions</summary>
-
+## Math Add-on Functions
 The following functions and constants are present within the math add-on:
 
-# Math.pythagorean()
+### Math.pythagorean()
 ```lua
 <void> Math.pythagorean(a1: number, b1: number): number
 ```
@@ -25,11 +23,11 @@ The function accepts 2 parameters, the first one being the side "A" and the othe
 
 In math, the result is the side "C", where the "C" is the hypothenuse.
 
-# Math.nan
+### Math.nan
 
 This is a constant variable, it equals to a inexpressible number which we like to call "NaN" which stands for "Not a Number"
 
-# Math.lerp()
+### Math.lerp()
 
 ```lua
 <void> Math.lerp(a: number, b: number, t: number): number
@@ -41,18 +39,12 @@ Operates an lerp interpolation from provided parameters.
 
 ***
 
-</details>
-
 # 2. XTable
 > [!TIP]
 > This add-on offers creating new tables in a format that i like to call as ***"XTable"*** where the table contains functions and iterateable properties, and much more.
 
-<details>
-<summary>View XTable Add-on functions</summary>
-
-The following functions are present within the xtable add-on:
-
-# 1. XTableAddon.new()
+## XTableAddon Functions
+### 1. XTableAddon.new()
 
 ```lua
 <void> XTableAddon.new(contents: ...any): XTable
@@ -62,14 +54,10 @@ Creates a new XTable and accepts infinite amount of parameters, these parameters
 
 ***
 
-Thats basically it from the XTableAddon....
+Thats basically it from the XTableAddon.
 
-</details>
-
-<details>
-<summary>View XTable functions</summary>
-
-# 1. XTable.copy()
+## XTable Functions 
+### 1. XTable.copy()
 
 ```lua
 <void> XTable.copy(): XTable
@@ -77,7 +65,7 @@ Thats basically it from the XTableAddon....
 
 Simply copies the xtable, useful for reserves.
 
-# 2. XTable.insert()
+### 2. XTable.insert()
 
 ```lua
 <void> XTable.insert(content: any, index: number) <void>
@@ -87,7 +75,7 @@ Inserts content to the XTable using 2 parameters, first for the content and 2nd 
 
 If 2nd parameter was not provided, it will default to the length of the xtable.
 
-# 3. XTable.remove()
+### 3. XTable.remove()
 
 ```lua
 <void> XTable.remove(content: any, startIndex: number) <void>
@@ -95,15 +83,47 @@ If 2nd parameter was not provided, it will default to the length of the xtable.
 
 Removes content from the XTable using 2 parameters, first for the content to find and remove, and second is for at what index we will start searching for the content to remove.
 
-# 4. XTable:getcontentindex()
+### 4. XTable:getindex()
 
 ```lua
-<void> XTable:getcontentindex(content: any): number
-</details>
+<void> XTable:getindex(content: any): number
 ```
 
-Searches for the provided content and returns the index of it within the table, returns nil if the content does not exist.
+Searches for the provided content and returns the index/position of it, returns nil if the content does not exist within table.
 
-# 5. XTable:
+### 5. XTable:matches()
+
+```lua
+<void> XTable:matches(tab: XTable | Table): boolean
+```
+
+Compares current XTable and the provided table/xtable and returns a Boolean identifying if they're the exact same or different.
+
+### 6. XTable:foreachkey()
+
+```lua
+<void> XTable:foreachkey(iterator: (key, value) -> ()) <void>
+```
+
+Goes through the xtable's contents and iterates, firing the iterator callback and returning 2 arguments, ***key*** and ***value***, by "pairs" iteration method.
+
+### 7. XTable:foreach()
+
+```lua
+<void> XTable:foreach(iterator: (index, value) -> ()) <void>
+```
+
+Goes through the xtable's contents and iterates, firing the iterator callback and returning 2 arguments, ***index*** and ***value***, by "ipairs" iteration method.
+
+### 8. XTable:contentsort()
+
+```lua
+<void> XTable:contentsort(sorter: (value) -> boolean): (XTable, XTable)
+```
+
+Iterates through the whole contents, firing the sorter function parameter and passing the content, ***contentsort*** excepts a boolean in return, if nothing was returned, it will fallback to "false" boolean.
+
+If something was returned, for example not a boolean, and not a nil value, it will fallback to "true" boolean.
+
 
 
