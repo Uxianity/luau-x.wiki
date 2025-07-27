@@ -17,6 +17,14 @@ local LuauX = require(module.path)
 
 These add-ons come in handy as divided module packs that do their according jobs and intentions.
 
+## Add-ons List
+1. 
+
+> [!TIP]
+> To use them, after requiring the prior LuauX module, you need to get the addons, and specify the one you want to fetch. `LuauX.addons` and to fetch, as an example `LuauX.addons:XMath()`.
+
+
+
 
 
 
