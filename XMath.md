@@ -3,10 +3,15 @@ This add-on is made to simply add a few more variables and functions in-case of 
 ## XMathAddon.lerp()
 
 ```lua
-<void> XMathAddon.lerp(a1: number, b2: number, time: number): number
+<void> XMathAddon.lerp(a: number, b: number, time: number): number
 ```
 
 Operates an lerping operation using 2 values and a time identifier, the time identifier must range from 0-1. Using these parameters it returns a lerped number as the result.
+
+> [!TIP]
+> **LOGIC**
+>
+> If the value `A` is 10, the value `B` is 20, and `time` is 0.5, the result of the lerp would be 15
 
 ## XMathAddon.nan
 
@@ -23,4 +28,13 @@ An number represented by a word "NaN", short for "Not a Number". Caused by an op
 ```
 
 Operates a rounding operation by using a number range, max-min, the step incremental and the value to round.
+
+> [!TIP]
+> **LOGIC**
+>
+> If the `range` is `NumberRange.new(0,50)`, the `step` is 10, and the `value` is 47, the rounded result would be `50`.
+>
+> If the `range` is now `NumberRange.new(0,35)` and the `step` incremental is 2.5, and the `value` is 33, the rounded result would be `32.5`
+>
+> If the `range` is `NumberRange.new(30,30)` the whole function fallbacks to `30` regardless of step and value.
 
