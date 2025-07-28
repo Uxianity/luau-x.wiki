@@ -44,5 +44,7 @@ Last parameter is optional, it decides if it should return the step index of the
 > **STEP INDEX LOGIC**
 >
 > If the `range` is `NumberRange.new(0,50)`, and step is for example `10`, value is `16`. The result value is 20, but the `indexstep` is 2. Since there are 5 steps. ***(50/10)***
+>
+> If the `range` is `NumberRange.new(0,100)`, and `step` is 1, and the `value` is 37.5, the result is `38` in value, and the `indexstep` will fall to `38`. ***(38/1)***
 
 
