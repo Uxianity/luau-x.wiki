@@ -24,17 +24,25 @@ An number represented by a word "NaN", short for "Not a Number". Caused by an op
 ## XMathAddon.steprounding()
 
 ```lua
-<void> XMathAddon.steprounding(range: NumberRange, step: number, value: number): number
+<void> XMathAddon.steprounding(range: NumberRange, step: number, value: number, returnIndex: boolean): number
 ```
 
 Operates a rounding operation by using a number range, max-min, the step incremental and the value to round.
 
+Last parameter is optional, it decides if it should return the step index of the value.
+
 > [!TIP]
-> **LOGIC**
+> **ROUNDING LOGIC**
 >
 > If the `range` is `NumberRange.new(0,50)`, the `step` is 10, and the `value` is 47, the rounded result would be `50`.
 >
 > If the `range` is now `NumberRange.new(0,35)` and the `step` incremental is 2.5, and the `value` is 33, the rounded result would be `32.5`
 >
 > If the `range` is `NumberRange.new(30,30)` the whole function fallbacks to `30` regardless of step and value.
+>
+>
+> **STEP INDEX LOGIC**
+>
+> If the `range` is `NumberRange.new(0,50)`, and step is for example `10`, value is `16`. The result value is 20, but the `indexstep` is 2. Since there are 5 steps. ***(50/10)***
+
 
